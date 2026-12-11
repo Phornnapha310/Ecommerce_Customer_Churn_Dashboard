@@ -73,7 +73,7 @@ The dashboard consists of three pages:
 2. **Customer Behavior Analysis:** Behavioral comparisons between active and churned customers.
 3. **Customer Retention Strategy:** High-risk customer segments, key insights, and recommended business actions.
 
-📄 [View Full Dashboard (PDF)](dashboard/Ecommerce_Customer_Churn_Dashboard.pdf)
+📄 [View Full Dashboard (PDF)](Ecommerce_Customer_Churn_Dashboard.pdf)
 
 ## 💡 Business Recommendations
 
