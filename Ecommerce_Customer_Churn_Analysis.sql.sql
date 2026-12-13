@@ -288,7 +288,7 @@ FROM Customer_Groups
 GROUP BY Purchase_Group, Login_Frequency_Label
 ORDER BY Purchase_Group, Login_Frequency_Label;
 
--- 12 Analysis: Average Order Value by Churn Status
+-- Analysis 12: Average Order Value by Churn Status
 SELECT
 	Churned,
     COUNT(Average_Order_Value) AS Customers_With_Data,
